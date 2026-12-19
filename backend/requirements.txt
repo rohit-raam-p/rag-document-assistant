@@ -1,0 +1,17 @@
+# Backend, database, and RAG runtime dependencies.
+#
+# Version ranges are bounded to the verified major/minor lines and support
+# Python 3.11+.
+
+fastapi>=0.104.0,<0.116.0
+pydantic>=2.5.0,<3.0.0
+# >=2.4.0 is required for `NoDecode`, which lets BACKEND_CORS_ORIGINS be
+# supplied as a comma-separated env value instead of a JSON array.
+pydantic-settings>=2.4.0,<3.0.0
+uvicorn[standard]>=0.24.0,<0.32.0
+python-multipart>=0.0.6,<0.0.10
+groq>=0.13.0,<1.0.0
+psycopg[binary]>=3.2.0,<4.0.0
+sentence-transformers>=6.3.0,<7.0.0
+langgraph>=1.3.5,<2.0.0
+PyMuPDF>=2.3.0,<3.0.0

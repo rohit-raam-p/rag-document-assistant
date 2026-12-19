@@ -1,0 +1,12 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Local secrets — never commit populated env files (only .env.example is tracked)
+.env
+.env.local
+.env.*.local

@@ -1,0 +1,27 @@
+# Python environments and generated files
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.egg-info/
+
+# Build outputs and installed frontend dependencies
+build/
+dist/
+node_modules/
+
+# Logs and local secrets
+*.log
+.env
+.env.*
+!backend/.env.example
+!frontend/.env.example
